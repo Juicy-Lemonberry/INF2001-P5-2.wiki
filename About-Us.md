@@ -1,0 +1,1 @@
+This is smth about us lmao
