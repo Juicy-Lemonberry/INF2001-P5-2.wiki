@@ -1,1 +1,1 @@
-This is smth about us lmao
+we die die will complete
